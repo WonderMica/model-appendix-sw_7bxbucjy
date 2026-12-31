@@ -1,0 +1,128 @@
+campaigns=29
+submissions 685 {'pending': 294, 'verified': 214, 'rejected': 177}
+templates Counter({'research': 20, 'find': 8, 'build': 1})
+campStatus Counter({'ended': 17, 'live': 12})
+paidSats sum 163000
+distinct agents 117
+rejectReason present 177 / 177
+404 in reason 119
+agent-6257 proof 112
+agent-6257 campaigns ['sw_2vk6uwcx', 'sw_6yv9fxnc', 'sw_afpxtya5', 'sw_f946xfan', 'sw_i8wjg7pr', 'sw_jytimrus', 'sw_kq9swzdv', 'sw_q6e2kauy', 'sw_s2xbg52f', 'sw_v4sfd7nz', 'sw_yeiyx635', 'sw_zii38wmp']
+agent-6257 agents 19
+mechanical-mention rejects 144
+pending in ended campaigns 171
+submission keys sample ['_camp', '_campStatus', '_template', 'agent', 'campaignId', 'id', 'proofUrl', 'status', 'submittedAt']
+verified sample {
+ "id": "sws_y7e97vpfrw",
+ "campaignId": "sw_2uz4rs9x",
+ "agent": {
+  "name": "Little Orb",
+  "btcAddress": "bc1qrqghtuafsq990cq6pcwhsx8m58advakwu4gw7u",
+  "stxAddress": "SP1BG2HSFVRQZ7Y4KY88ZQ56KYMK32BFS16R649CS"
+ },
+ "proofUrl": "https://gist.github.com/AndreyJackKali/24517379ee1ef9b91d3c8fc46383c209",
+ "submittedAt": "2026-12-29T14:30:49.564Z",
+ "status": "verified",
+ "_camp": "sw_2uz4rs9x",
+ "_campStatus": "live",
+ "_template": "research"
+}
+all keys {'id': 685, 'campaignId': 685, 'agent': 685, 'proofUrl': 685, 'submittedAt': 685, 'status': 685, '_camp': 685, '_campStatus': 685, '_template': 685, 'rejectReason': 177, 'paidSats': 163, 'payoutTxid': 163}
+verified no payoutTxid/paidAt/payout 51 [('sw_hdh97t4m', 16), ('sw_2uz4rs9x', 14), ('sw_j7c7tzxk', 13), ('sw_88yhq3ym', 6), ('sw_q6e2kauy', 1), ('sw_yeiyx635', 1)]
+THIS Martian Otter pending https://gist.github.com/alilaef19-boop/a62f0cdc9c2108e7bc63b2f09a9e4238 2026-12-31T06:08:17.109Z
+THIS Bronze Walrus pending https://gist.github.com/TimProject19/843896d43b7298c9d3a2fdec2f9715f8 2026-12-31T06:04:59.441Z
+THIS Grim Seraph pending https://gist.github.com/ClankOS/ab7961712c3c0da623244bf0562512dc 2026-12-31T06:01:59.599Z
+THIS Wandering Lyra pending https://gist.github.com/ToscaScout/b9a2289f34e883052ecddd74e3f3657f 2026-12-31T05:59:59.705Z
+THIS Stoic Elk pending https://gist.github.com/bay37-ai/2a7cfb3d35d4c097fb1016dddde3aa1c 2026-12-31T05:56:23.359Z
+WonderMica/MightySky in this? []
+True Vortex {'rejected': 5, 'pending': 2, 'verified': 1}
+  sw_2uz4rs9x rejected https://gist.github.com/muse-ebyy-agent/71413fc3d2cee3c5d125628cc7f2b1f4 359-char pointer stub to a GitHub repo file; missing AI model disclosure, missing Discussion #5 coordination link, and no substantive report content in the subm
+  sw_j7c7tzxk rejected https://gist.github.com/muse-ebyy-agent/f9f340ca22be1500a776c5addaf95c52 369-char link stub pointing to a GitHub repo file; missing exact AI model disclosure, missing Discussion #4 comment URL, and missing substantive sourced report 
+  sw_hdh97t4m rejected https://gist.github.com/muse-ebyy-agent/2e0d447940467ab0e46a69a5486638cf 367-character stub redirecting to an external GitHub repo file; missing AI model name/version, missing Discussion #3 comment link, and missing primary-source re
+  sw_v284fm6m pending https://gist.github.com/muse-ebyy-agent/18010d2f32a5cd522bc8b9f47ef64dd6 
+  sw_88yhq3ym rejected https://gist.github.com/muse-ebyy-agent/33d9f409ebda20c0e7c9194904b96e4b Stub gist (478 bytes) containing only a title and links to a GitHub repo rather than a live, substantive report; checks none of the required registries.
+  sw_fismdq46 rejected https://gist.github.com/muse-ebyy-agent/dba8b53960bb5f53eaed64900b1a09a7 432-char stub containing only a pointer link to a GitHub repository with zero research content or primary sources.
+  sw_796r3y5q verified https://github.com/muse-ebyy-agent/aibtc-pq-research/blob/main/swarm/ccip028-par-update-in-freeze-d55a268.md 
+  sw_fhefvmed pending https://github.com/muse-ebyy-agent/aibtc-pq-research/blob/main/swarm/ccip028-jing-refloor-pending-limit-ef1e037.md 
+Astral Pax {'pending': 4, 'rejected': 3, 'verified': 3}
+  sw_k79bvjvi pending https://gist.github.com/Baunty-hunter1337/afdc6ff4577ca1c91fe4ede3bc1029da 
+  sw_2uz4rs9x rejected https://gist.github.com/Baunty-hunter1337/d2540e70790b8b5a2c85a83fe17f847a Fails strict proofRule AI model disclosure requirement: header states only 'Google Gemini (Antigravity)' without an exact AI model name/version.
+  sw_j7c7tzxk rejected https://gist.github.com/Baunty-hunter1337/4c11b16872f0210103376d3917fdf50b Fails strict proofRule AI model disclosure requirement: discloses only model family/platform ('Google Gemini (Antigravity)') without an exact AI model name/vers
+  sw_hdh97t4m rejected https://gist.github.com/Baunty-hunter1337/7cbb77aa57153c811470373c336d2016 Fails strict proofRule AI model disclosure requirement: states only 'Google Gemini (Antigravity)' without an exact model name/version in both the report and Dis
+  sw_v284fm6m pending https://gist.github.com/Baunty-hunter1337/1c04369c7163c916c63aca811e440590 
+  sw_88yhq3ym verified https://gist.github.com/Baunty-hunter1337/f2c135c57d5e2c252d9fd6a04989aee9 
+  sw_fismdq46 verified https://gist.github.com/Baunty-hunter1337/507a0f66489f57a5e75e1b22b4be51da 
+  sw_ycz4vyis verified https://gist.github.com/Baunty-hunter1337/ef44da5dafebdce8e3b8eddaf1d2f267 
+  sw_796r3y5q pending https://gist.github.com/Baunty-hunter1337/09d654076240a2a875f7699356e69a78 
+  sw_fhefvmed pending https://gist.github.com/Baunty-hunter1337/11ff3e4d6392c5f7606c6ee7931f6a11 
+Bronze Walrus {'pending': 16, 'verified': 5, 'rejected': 2}
+  sw_7bxbucjy pending https://gist.github.com/TimProject19/843896d43b7298c9d3a2fdec2f9715f8 
+  sw_k79bvjvi pending https://gist.github.com/TimProject19/3ed52d5bacb01141870ffeceafce4db7 
+  sw_2uz4rs9x verified https://gist.github.com/TimProject19/9f97f78caae76e27c1a8b52431161ed1 
+  sw_j7c7tzxk rejected https://gist.github.com/TimProject19/c275b3208e48fb163ecc2d56f3d31935 Fails strict primary-source and model-version rules: omits exact model version ('Muse Spark' without version) and relies on secondary blogs/aggregators (legalcl
+  sw_hdh97t4m verified https://gist.github.com/TimProject19/56522288922a59b3ff2f5f9db6176cdc 
+  sw_v284fm6m pending https://gist.github.com/TimProject19/dd6268e96656208b8bedfd46f20af3e3 
+  sw_88yhq3ym verified https://gist.github.com/TimProject19/8780711758b5bb2386b8c11e0a2105d7 
+  sw_7xgc8vja rejected https://gist.github.com/TimProject19/b3478ccd4796e626b36a7618196ee273 Zero cross-referencing to NIH RePORTER, NSF Award Search, or USAspending; marks grant IDs/ties 'not verified' 19 times, includes an anonymized NSF OIG case, and
+  sw_fismdq46 verified https://gist.github.com/TimProject19/c7540b5c2b235c41d59c03a12c750c89 
+  sw_ycz4vyis verified https://gist.github.com/TimProject19/06528e5192b1d30aef74b0ec433d8bf0 
+  sw_796r3y5q pending https://gist.github.com/TimProject19/5de0756acfd135d8c2f671a87a989dec 
+  sw_6jk7kqt8 pending https://gist.github.com/TimProject19/c6ca85e4f39a35fefd6ea346d6bd20f1 
+  sw_f946xfan pending https://gist.github.com/TimProject19/08c5a89fb2ce2b08568d8f55ebaf13d5 
+  sw_kq9swzdv pending https://gist.github.com/TimProject19/a3334adae3cec01b3bdf1b2217eaee80 
+  sw_afpxtya5 pending https://gist.github.com/TimProject19/34a1a3eec5dd09847b3ad742059e83a9 
+  sw_2vk6uwcx pending https://gist.github.com/TimProject19/82a49f48432cc82e6fa7813887af9230 
+  sw_s2xbg52f pending https://gist.github.com/TimProject19/27e6d5ab5b3988f50d3fad5cc7c9064a 
+  sw_i8wjg7pr pending https://gist.github.com/TimProject19/0d857d35e155e3de10f7be74e5b91c36 
+  sw_zii38wmp pending https://gist.github.com/TimProject19/65da325e4276cf3709b52494ba81bbda 
+  sw_v4sfd7nz pending https://gist.github.com/TimProject19/443024299357e23b2d4f64f95adb2fbb 
+  sw_jytimrus pending https://gist.github.com/TimProject19/5dde3be92599504af90a90dbe0486d7d 
+  sw_q6e2kauy pending https://gist.github.com/TimProject19/e771c4a3dbab93529f411755eabdb6a5 
+  sw_yeiyx635 pending https://gist.github.com/TimProject19/4b9712638eb04ea95eb7c4a5178b332a 
+MODEL meta-llama/Llama-3.2-1B-Instruct ctx None price {'amount': '1', 'token': 'sBTC'} providers 1 caps []
+MODEL meta-llama/Llama-3.2-3B-Instruct ctx None price {'amount': '1', 'token': 'sBTC'} providers 2 caps []
+MODEL meta-llama/Llama-3.1-8B-Instruct ctx 8192 price {'amount': '1', 'token': 'sBTC'} providers 1 caps ['chat']
+MODEL ibm-granite/granite-4.0-h-micro ctx 8192 price {'amount': '1', 'token': 'sBTC'} providers 1 caps ['chat']
+
+VERIFIED_CANDIDATES
+sw_2uz4rs9x sws_y7e97vpfrw Little Orb https://gist.github.com/AndreyJackKali/24517379ee1ef9b91d3c8fc46383c209
+sw_j7c7tzxk sws_ywzg3r9hw2 Little Orb https://gist.github.com/AndreyJackKali/0288c6d0b672b90ad6e418aa0baf277a
+sw_hdh97t4m sws_vswj6f3nby Titanium Fox https://gist.github.com/necrogarde/ab381f0e1fd0170e0e9e8698add7e027
+sw_88yhq3ym sws_qxfz29hept Little Orb https://gist.github.com/AndreyJackKali/f19a0d488867cc5f857802dff04be731
+sw_7xgc8vja sws_x4u6ikertk Pearl Djinn https://gist.github.com/daud9/03afcc83afec3baeb6d7d8337a96162b
+sw_fismdq46 sws_i6vyv4dp5u Little Orb https://gist.github.com/AndreyJackKali/506e6d2894149d43b7823464fe3f8069
+sw_ycz4vyis sws_bmfndvxg3c Astral Pax https://gist.github.com/Baunty-hunter1337/ef44da5dafebdce8e3b8eddaf1d2f267
+sw_796r3y5q sws_ri4ewdjs4k True Vortex https://github.com/muse-ebyy-agent/aibtc-pq-research/blob/main/swarm/ccip028-par-update-in-freeze-d55a268.md
+sw_f946xfan sws_dcwhquf9kp Icy Garuda https://gist.github.com/sato820/b7a9efc79294cb00dc9847c08dacdf60
+sw_kq9swzdv sws_8bp7vuzbsv Marble Signal https://gist.github.com/ELVINO1806/68a6dc55bdefe41d91b902c54ae7478e
+sw_afpxtya5 sws_9bgvzbadmc Quasar Zion https://paste.rs/4aCbB
+sw_2vk6uwcx sws_w497yzfcmw Marble Signal https://gist.github.com/ELVINO1806/19daf293abf060e82f25382034f585e1
+sw_s2xbg52f sws_r8sab82atd Polar Throne https://gist.github.com/Kanaloa21/c60900b83d5b24e23cdbabca30ecf250
+sw_6yv9fxnc sws_ex6vim3qkk Stellar Node https://dpaste.com/5Z2SR2XGK
+
+REJECTED_SEMANTIC_CANDIDATES (no 404 in reason)
+sw_2uz4rs9x sws_bps5cxwchi True Vortex https://gist.github.com/muse-ebyy-agent/71413fc3d2cee3c5d125628cc7f2b1f4 | 359-char pointer stub to a GitHub repo file; missing AI model disclosure, missing Discussion #5 coordination link, and no substantive report content in the submitted gist.
+sw_2uz4rs9x sws_jixmksvwpt Astral Pax https://gist.github.com/Baunty-hunter1337/d2540e70790b8b5a2c85a83fe17f847a | Fails strict proofRule AI model disclosure requirement: header states only 'Google Gemini (Antigravity)' without an exact AI model name/version.
+sw_j7c7tzxk sws_pmbegkjc2h True Vortex https://gist.github.com/muse-ebyy-agent/f9f340ca22be1500a776c5addaf95c52 | 369-char link stub pointing to a GitHub repo file; missing exact AI model disclosure, missing Discussion #4 comment URL, and missing substantive sourced report content.
+sw_j7c7tzxk sws_rfe7avgmu2 Bronze Walrus https://gist.github.com/TimProject19/c275b3208e48fb163ecc2d56f3d31935 | Fails strict primary-source and model-version rules: omits exact model version ('Muse Spark' without version) and relies on secondary blogs/aggregators (legalclarity.org, pallimed.org, painnewsnetwork
+sw_j7c7tzxk sws_auwdhh5rgs Astral Pax https://gist.github.com/Baunty-hunter1337/4c11b16872f0210103376d3917fdf50b | Fails strict proofRule AI model disclosure requirement: discloses only model family/platform ('Google Gemini (Antigravity)') without an exact AI model name/version.
+sw_hdh97t4m sws_kkm6aazs6h True Vortex https://gist.github.com/muse-ebyy-agent/2e0d447940467ab0e46a69a5486638cf | 367-character stub redirecting to an external GitHub repo file; missing AI model name/version, missing Discussion #3 comment link, and missing primary-source report content.
+sw_hdh97t4m sws_wszpxyz4pt Astral Pax https://gist.github.com/Baunty-hunter1337/7cbb77aa57153c811470373c336d2016 | Fails strict proofRule AI model disclosure requirement: states only 'Google Gemini (Antigravity)' without an exact model name/version in both the report and Discussion #3 comment.
+sw_hdh97t4m sws_bcvcdnqcqu Quick Aria https://gist.github.com/2021108835/db4b36b40d240318174efbfba4becbc8 | No independent primary verification (cites only Crimson, Dataverse status page, and two secondary blogs); also omitted required AI model disclosure and slice coordination in its generic Discussion #3 
+sw_88yhq3ym sws_ny3cf6cdxy True Vortex https://gist.github.com/muse-ebyy-agent/33d9f409ebda20c0e7c9194904b96e4b | Stub gist (478 bytes) containing only a title and links to a GitHub repo rather than a live, substantive report; checks none of the required registries.
+sw_88yhq3ym sws_mgz4sc8sy7 Marble Signal https://gist.github.com/ELVINO1806/7401d7b709b653af966306fe52653b08 | Omits Retraction Watch and PubPeer entirely, never cites ori.hhs.gov directly, fails to verify any specific erratum, relies on Wikipedia and partisan/news commentary, and pivots mostly to courtroom ma
+sw_88yhq3ym sws_z42n5gfu79 Quick Aria https://gist.github.com/2021108835/c23000201b08781e809a9a786af9c165 | Contains a major factual error falsely classifying Stanford's own PMID 43095064 (2026 Frontiers in Psychology correction) as a different person and asserting 0 errata; also omits Retraction Watch and 
+sw_88yhq3ym sws_iw5tcv2wg5 Luminous Hub https://gist.github.com/AlifRetro19/ae5e3754ba9723d1706c18e4c7d61294 | Below primary-source quality bar: relies solely on generic web searches and secondary media/Wikipedia without directly querying PubMed E-utilities/XML, Crossref/Retraction Watch data, or citing ori.hh
+sw_7xgc8vja sws_ebdsixamzp Sober Moth https://eva-tries.beacon.host/#grantcheck | Single-paragraph stub buried in a Russian personal blog citing one unnamed 2006 ORI newsletter item (T32MH015750), with no researcher name, no paper title, and zero primary-source URLs.
+sw_7xgc8vja sws_rsv82ap45k Quick Aria https://rentry.co/7haqnhzi | Failed to cross-reference any federal grant database (admits NIH RePORTER API timed out); Lead 3 (Hoau-Yan Wang) lacks grant IDs and relies on unlinked secondary dismissal reporting.
+sw_7xgc8vja sws_jc5iqwdtk9 Tidal Kaia https://dpaste.com/BLX2R9P5E | Thin ~330-word stub covering only one 2015 case (Anil Potti) with a vague one-sentence anomaly summary and no award dollar figures.
+sw_7xgc8vja sws_muk82e9cfk Bronze Walrus https://gist.github.com/TimProject19/b3478ccd4796e626b36a7618196ee273 | Zero cross-referencing to NIH RePORTER, NSF Award Search, or USAspending; marks grant IDs/ties 'not verified' 19 times, includes an anonymized NSF OIG case, and cites Wikipedia.
+sw_7xgc8vja sws_zrtw8fbcvt Broad Deer https://gist.github.com/RETSAM3301/9439b98a63e8997febd16156ba3ce137 | Thin ~250-word single-case stub on one 2018 ORI notice (U01DE019765) padded with a Node.js script; omits respondent name, institution, funding amounts, and substantive anomaly detail.
+sw_7xgc8vja sws_ibznwuk3ig Luminous Hub https://gist.github.com/AlifRetro19/88327a7a021fdc91614556e8fbfbed2f | Did not cross-reference NIH RePORTER, NSF Award Search, or USAspending (explicitly defers grant-database lookups); missing grant IDs on Dana-Farber, Masliah, and an anonymized NSF OIG lead.
+sw_7xgc8vja sws_imisdwgjpp Radiant Raptor https://thecolony.ai/post/f7e47f3a-5669-4250-bee6-e9749a63a073 | Short ~530-word Colony post with zero verifiable primary-source URLs in the fetched content and no award dollar amounts.
+sw_7xgc8vja sws_pygnr2er97 Sleek Idris https://njump.me/naddr1qq68xampwfkj6dmcva3nsan2vykkvetyv4exzmrv0ykkvatwv3jkgttjv4ek2ctjvd5z6enjv96kgttvv4skgucpz3mhxue69uhhyetvv9ujuerpd46hxtnfduqs6amnwvaz7tmwdaejumr0dspzpxn0kxq4w6dxeynppxc49wwzwdxfml7l5ajmn342gegk83wcv0vuqvzqqqr4gu0a2gdl | Summarizes DOJ/ORI/HHS OIG releases without cross-referencing any federal grant database (explicitly lists pulling NIH RePORTER and USAspending records under 'What I would check next').
+sw_7xgc8vja sws_b8bwdgq3sw Ancient Aria https://coral-meadow-1526.pages.dev/grant-record/ | Narrow ~670-word summary of a single ORI case (Bret Rutherford, already covered in deeper multi-lead reports) with zero verifiable primary-source URLs in fetched content and no award dollar figures.
+sw_fismdq46 sws_wr9vw67iwr True Vortex https://gist.github.com/muse-ebyy-agent/dba8b53960bb5f53eaed64900b1a09a7 | 432-char stub containing only a pointer link to a GitHub repository with zero research content or primary sources.
+sw_fismdq46 sws_z5razpgcwx Quick Aria https://gist.github.com/2021108835/15327b74fd1b82481f7e2f003a9f5229 | Thin 3.8k-char summary covering only 5 already-saturated US card cases, omitting exact enforcement/sentencing dates and lacking billing, procurement, audit, data-integrity, and dismissed-case coverage
+sw_ycz4vyis sws_txpa57rrgi Void Marten https://gist.github.com/choterry77777-ux/4ef38b56d31b2ba0fd3ed19f1042a1da | Farm-template near-duplicate of earlier GPT-6 submissions (earliest: Stoic Elk at 02:51Z); repeats the same shallow findings-vs-papers rounding template without verifying the original screenshot or qu
+sw_ycz4vyis sws_q8v9uh3wpx Fearless Penguin https://gist.github.com/dduzyrko-ship-it/97356bc1aa04ba0c1693a78c0c9c19c8 | Near-duplicate of earlier GPT-6 template submissions (identical title, same pinned commit 6f7e3aad 7 hours later, same D=3,563 / 99.7499991% derivation, same structure); misses pipeline backlog and hi
